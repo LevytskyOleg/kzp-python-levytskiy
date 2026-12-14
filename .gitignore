@@ -1,0 +1,15 @@
+ if (Test-Path src\kzp_lab06\__init__.py) { Remove-Item __init__.py } else { Move-Item __init__.py src\kzp_lab06\__init__.py }
+
+@"
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.vs/
+.vscode/
+"@ | Set-Content -Encoding utf8 .gitignore
