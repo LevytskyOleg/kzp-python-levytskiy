@@ -43,3 +43,4 @@ jobs:
           path: dist/*.whl
 '@
 [System.IO.File]::WriteAllText("$PWD\.github\workflows\ci.yml", $yaml, [System.Text.UTF8Encoding]::new($false))
+Get-Content .github\workflows\ci.yml -TotalCount 5
